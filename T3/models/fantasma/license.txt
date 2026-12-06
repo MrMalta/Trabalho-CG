@@ -1,0 +1,11 @@
+Model Information:
+* title:	CyberPunk Gastly
+* source:	https://sketchfab.com/3d-models/cyberpunk-gastly-5bde301b18ea40b186837fa51f2dd1da
+* author:	kelvysb (https://sketchfab.com/Kelvysb)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "CyberPunk Gastly" (https://sketchfab.com/3d-models/cyberpunk-gastly-5bde301b18ea40b186837fa51f2dd1da) by kelvysb (https://sketchfab.com/Kelvysb) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
